@@ -1,0 +1,32 @@
+Starting: Intent { cmp=dev.fluency.jank.demo/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: dev.fluency.jank.demo/.MainActivity
+TotalTime: 277
+WaitTime: 279
+Complete
+普通采样 16.457154 ms  ·  未超过下限
+watchdog 未触发   ·   本次前台已确认 1 次
+实际阻塞 209.397769 ms  ·  区间内，确认卡顿
+watchdog 已触发   ·   本次前台已确认 2 次
+实际阻塞 208.130846 ms  ·  区间内，确认卡顿
+watchdog 已触发   ·   本次前台已确认 3 次
+实际阻塞 207.482693 ms  ·  区间内，确认卡顿
+watchdog 已触发   ·   本次前台已确认 4 次
+回放 84.000000 ms  ·  未超过下限
+回放 84.000001 ms  ·  区间内，确认卡顿
+回放 9999.999999 ms  ·  区间内，确认卡顿
+回放 10000.000000 ms  ·  已达到上限，排除
+Starting: Intent { cmp=dev.fluency.jank.demo/.MainActivity }
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: dev.fluency.jank.demo/.MainActivity
+TotalTime: 63
+WaitTime: 68
+Complete
+回前台 32.188077 ms  ·  未超过下限
+watchdog 未触发   ·   本次前台已确认 0 次
+恢复后阻塞 208.671693 ms  ·  区间内，确认卡顿
+watchdog 已触发   ·   本次前台已确认 1 次
+PASS

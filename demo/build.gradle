@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'dev.fluency.jank.demo'
+    compileSdk 32
+    defaultConfig {
+        applicationId 'dev.fluency.jank.demo'
+        minSdk 21
+        targetSdk 32
+        versionCode 1
+        versionName '1.0'
+    }
+}
+dependencies { implementation project(':sdk') }

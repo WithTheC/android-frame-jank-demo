@@ -1,0 +1,27 @@
+pluginManagement {
+    repositories {
+        def mirror = System.getenv('ANDROID_MAVEN_MIRROR')
+        if (mirror) maven { url = uri(mirror) }
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+    resolutionStrategy {
+        eachPlugin {
+            if (requested.id.id in ['com.android.application', 'com.android.library']) {
+                useModule("com.android.tools.build:gradle:${requested.version}")
+            }
+        }
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        def mirror = System.getenv('ANDROID_MAVEN_MIRROR')
+        if (mirror) maven { url = uri(mirror) }
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = 'frame-jank-demo'
+include ':sdk', ':demo'

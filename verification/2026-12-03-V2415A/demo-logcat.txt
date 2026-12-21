@@ -1,0 +1,15 @@
+--------- beginning of main
+12-03 16:51:15.195 I/FrameJankDemo(12977): 90.805923 ms  ·  区间内，确认卡顿
+12-03 16:51:15.195 I/FrameJankDemo(12977): watchdog 已触发   ·   本次前台已确认 1 次
+12-03 16:51:17.627 I/FrameJankDemo(12977): 16.457154 ms  ·  未超过下限
+12-03 16:51:17.627 I/FrameJankDemo(12977): watchdog 未触发   ·   本次前台已确认 1 次
+12-03 16:51:19.920 I/FrameJankDemo(12977): 209.397769 ms  ·  区间内，确认卡顿
+12-03 16:51:19.920 I/FrameJankDemo(12977): watchdog 已触发   ·   本次前台已确认 2 次
+12-03 16:51:22.382 I/FrameJankDemo(12977): 208.130846 ms  ·  区间内，确认卡顿
+12-03 16:51:22.382 I/FrameJankDemo(12977): watchdog 已触发   ·   本次前台已确认 3 次
+12-03 16:51:24.845 I/FrameJankDemo(12977): 207.482693 ms  ·  区间内，确认卡顿
+12-03 16:51:24.845 I/FrameJankDemo(12977): watchdog 已触发   ·   本次前台已确认 4 次
+12-03 16:51:38.916 I/FrameJankDemo(12977): 32.188077 ms  ·  未超过下限
+12-03 16:51:38.916 I/FrameJankDemo(12977): watchdog 未触发   ·   本次前台已确认 0 次
+12-03 16:51:41.383 I/FrameJankDemo(12977): 208.671693 ms  ·  区间内，确认卡顿
+12-03 16:51:41.383 I/FrameJankDemo(12977): watchdog 已触发   ·   本次前台已确认 1 次
